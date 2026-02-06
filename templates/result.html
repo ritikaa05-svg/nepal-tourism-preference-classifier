@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classification Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📍 {{ tourism_type }} Tourism Places</h1>
+
+{% if error %}
+    <p style="color:red;">{{ error }}</p>
+{% else %}
+<table>
+    <tr>
+        <th>Place Name</th>
+        <th>Preference Score</th>
+    </tr>
+
+    {% for row in results %}
+    <tr>
+        <td>{{ row.pName }}</td>
+        <td>{{ row[tourism_type.lower()] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endif %}
+
+<br>
+<a href="/">🔙 Back</a>
+
+</body>
+</html>

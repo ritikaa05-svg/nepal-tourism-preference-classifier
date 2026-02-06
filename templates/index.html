@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nepal Tourism Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🇳🇵 Nepal Tourism Preference Classifier</h1>
+
+<p>Type a tourism category to see places offering it most.</p>
+
+<form action="/analyze" method="post">
+    <input 
+        type="text" 
+        name="tourism_type" 
+        placeholder="culture / adventure / wildlife / sightseeing / history"
+        required
+    >
+    <br><br>
+    <button type="submit">Classify Places</button>
+</form>
+
+</body>
+</html>
